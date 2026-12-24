@@ -2000,3 +2000,18 @@ repo:
 ```bash
 htpasswd -BnBC 12 '' < password.txt
 ```
+
+
+## 🤝 Contributing
+Read contribution guide before submitting PR. Search to avoid duplicate issues.
+## 💬 Support
+- Bug report: https://github.com/PauloSalvator/emulate/issues
+- General discussion: https://github.com/PauloSalvator/emulate/discussions
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=PauloSalvator/emulate&type=Date)](https://star-history.com/#PauloSalvator/emulate&Date)
+## 🙏 Acknowledgements
+Thanks to all contributors and dependencies.
+## ⚠️ Disclaimer
+For research purpose only. Users must comply with applicable laws.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © PauloSalvator
