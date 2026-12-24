@@ -1947,3 +1947,10 @@ Tokens are configured in the seed config and map to users. Pass them as `Authori
 **Microsoft**: OIDC authorization code flow with PKCE support. Also supports client credentials grants. Microsoft Graph `/v1.0/me` available.
 
 **AWS**: Bearer tokens or IAM access key credentials. Default key pair always seeded: `AKIAIOSFODNN7EXAMPLE` / `wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY`.
+
+
+## 🛠 Troubleshooting
+Please check existing issues and docs before opening new issues.
+## 📦 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+> Tip: Watch this repo to get update notifications.
