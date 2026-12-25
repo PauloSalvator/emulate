@@ -2015,3 +2015,18 @@ Thanks to all contributors and dependencies.
 For research purpose only. Users must comply with applicable laws.
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © PauloSalvator
+
+
+## Versioning
+
+emulate follows [Semantic Versioning](https://semver.org/) 2.0.0.
+
+Given a version **MAJOR.MINOR.PATCH**:
+
+| Bump | When | Example |
+|------|------|---------|
+| MAJOR | Breaking API changes | 1.0.0 → 2.0.0 |
+| MINOR | New features (backward-compatible) | 1.0.0 → 1.1.0 |
+| PATCH | Bug fixes (backward-compatible) | 1.0.0 → 1.0.1 |
+
+Pre-release: `2.0.0-alpha.1`, `2.0.0-beta.2`, `2.0.0-rc.1`
